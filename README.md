@@ -1,0 +1,22 @@
+# Technologie Web – L3 IAGE
+
+Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des travaux pratiques.
+
+## Récupérer les fichiers
+
+- Pour tout télécharger : bouton vert **Code**, puis **Download ZIP**.
+- Pour un seul fichier : cliquer dessus, puis sur le bouton de téléchargement en haut à droite.
+
+## Les séances
+
+| Séance | Contenu | Fichiers |
+|---|---|---|
+| 1 | Le backend, PHP, la POO, les API REST, les installations | [Présentation](seance-01/SEANCE_01_notions_php_poo_backend_installations.pdf) · [exemples](seance-01/exemples) |
+| 3 | MiniCampus en PHP simple : lister, ajouter, modifier, supprimer | [Guide](seance-03/GUIDE_L3_IAGE_minicampus1.pdf) · [kit de départ](seance-03/kit_depart) · [code](seance-03/minicampus1) |
+
+## Lancer MiniCampus
+
+1. Copier le dossier `minicampus1` dans `C:\xampp\htdocs\`.
+2. Démarrer Apache et MySQL dans XAMPP.
+3. Dans phpMyAdmin, onglet **SQL** : exécuter le contenu de `minicampus.sql`.
+4. Ouvrir `http://localhost/minicampus1/`.
