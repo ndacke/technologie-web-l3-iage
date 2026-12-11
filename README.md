@@ -7,6 +7,10 @@ Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des t
 - Pour tout télécharger : bouton vert **Code**, puis **Download ZIP**.
 - Pour un seul fichier : cliquer dessus, puis sur le bouton de téléchargement en haut à droite.
 
+## Le projet du semestre
+
+[Présentation du projet MiniCampus (PDF)](projet/MINICAMPUS_description_du_projet.pdf) : les objectifs, les règles de gestion, les tables, les fonctionnalités et les étapes.
+
 ## Les séances
 
 | Séance | Contenu | Fichiers |
