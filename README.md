@@ -16,7 +16,7 @@ Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des t
 | Séance | Contenu | Fichiers |
 |---|---|---|
 | 1 | Le backend, PHP, la POO, les API REST, les installations | [Présentation](seance-01/SEANCE_01_notions_php_poo_backend_installations.pdf) · [exemples](seance-01/exemples) |
-| 3 | MiniCampus en PHP simple : lister, ajouter, modifier, supprimer | [kit de départ](seance-03/kit_depart) |
+| 3 | MiniCampus en PHP simple : lister, ajouter, modifier, supprimer | [Guide](seance-03/GUIDE_L3_IAGE_minicampus1.pdf) · [kit de départ](seance-03/kit_depart) |
 
 ## Lancer MiniCampus
 
