@@ -11,6 +11,10 @@ Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des t
 
 [Présentation du projet MiniCampus (PDF)](projet/MINICAMPUS_description_du_projet.pdf) : les objectifs, les règles de gestion, les tables, les fonctionnalités et les étapes.
 
+## La base de données
+
+Le fichier [base_de_donnees/minicampus.sql](base_de_donnees/minicampus.sql) crée la base `minicampus` et la table `etudiants` (`idEtudiant`, `nomEtudiant`, `prenomEtudiant`, `matricule`, `classe`) avec 4 étudiants. Dans phpMyAdmin, onglet **SQL** : coller son contenu, puis **Exécuter**.
+
 ## Bootstrap
 
 Le dossier [bootstrap](bootstrap) contient Bootstrap 5.3.3, utilisable sans Internet. Le copier à côté de `index.php`, puis :
