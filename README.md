@@ -11,6 +11,13 @@ Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des t
 
 [Présentation du projet MiniCampus (PDF)](projet/MINICAMPUS_description_du_projet.pdf) : les objectifs, les règles de gestion, les tables, les fonctionnalités et les étapes.
 
+## Bootstrap
+
+Le dossier [bootstrap](bootstrap) contient Bootstrap 5.3.3, utilisable sans Internet. Le copier à côté de `index.php`, puis :
+
+- dans `<head>` : `<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">`
+- avant `</body>` : `<script src="bootstrap/js/bootstrap.bundle.min.js"></script>`
+
 ## Les séances
 
 | Séance | Contenu | Fichiers |
