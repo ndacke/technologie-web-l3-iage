@@ -1,4 +1,4 @@
--- MiniCampus : la base de données de la séance 2
+-- MiniCampus : la base de données
 -- À exécuter dans phpMyAdmin (onglet SQL) ou avec : mysql -u root < minicampus.sql
 
 CREATE DATABASE IF NOT EXISTS minicampus CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -7,17 +7,16 @@ USE minicampus;
 DROP TABLE IF EXISTS etudiants;
 
 CREATE TABLE etudiants (
-    id         INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-    matricule  VARCHAR(20)  NOT NULL UNIQUE,
-    prenom     VARCHAR(100) NOT NULL,
-    nom        VARCHAR(100) NOT NULL,
-    email      VARCHAR(150) NOT NULL,
-    classe     VARCHAR(20)  NOT NULL,
-    created_at TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP
+    idEtudiant     INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nomEtudiant    VARCHAR(100) NOT NULL,
+    prenomEtudiant VARCHAR(100) NOT NULL,
+    emailEtudiant  VARCHAR(150) NOT NULL,
+    matricule      VARCHAR(20)  NOT NULL UNIQUE,
+    classe         VARCHAR(20)  NOT NULL
 );
 
-INSERT INTO etudiants (matricule, prenom, nom, email, classe) VALUES
-    ('ETU-001', 'Fatou',  'Diop',   'fatou.diop@exemple.sn',   'L3 LGL'),
-    ('ETU-002', 'Moussa', 'Sow',    'moussa.sow@exemple.sn',   'L3 LGL'),
-    ('ETU-003', 'Awa',    'Ndiaye', 'awa.ndiaye@exemple.sn',   'L3 LRT'),
-    ('ETU-004', 'Cheikh', 'Fall',   'cheikh.fall@exemple.sn',  'L3 LRT');
+INSERT INTO etudiants (nomEtudiant, prenomEtudiant, emailEtudiant, matricule, classe) VALUES
+    ('Diop',   'Fatou',  'fatou.diop@exemple.sn',  'ETU-001', 'L3 LGL'),
+    ('Sow',    'Moussa', 'moussa.sow@exemple.sn',  'ETU-002', 'L3 LGL'),
+    ('Ndiaye', 'Awa',    'awa.ndiaye@exemple.sn',  'ETU-003', 'L3 LRT'),
+    ('Fall',   'Cheikh', 'cheikh.fall@exemple.sn', 'ETU-004', 'L3 LRT');
