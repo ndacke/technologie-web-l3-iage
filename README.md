@@ -13,7 +13,7 @@ Les supports du cours de Mme Ndacke GUEYE : présentations, guides et code des t
 
 ## La base de données
 
-Le fichier [base_de_donnees/minicampus.sql](base_de_donnees/minicampus.sql) crée la base `minicampus` et la table `etudiants` (`idEtudiant`, `nomEtudiant`, `prenomEtudiant`, `emailEtudiant`, `matricule`, `classe`) avec 4 étudiants. Dans phpMyAdmin, onglet **SQL** : coller son contenu, puis **Exécuter**.
+Le fichier [base_de_donnees/minicampus.sql](base_de_donnees/minicampus.sql) crée la base `minicampus` et la table `etudiant` (`idEtudiant`, `prenomEtudiant`, `nomEtudiant`, `emailEtudiant`, `matricule`, `classe`) avec 4 étudiants. Dans phpMyAdmin, onglet **SQL** : coller son contenu, puis **Exécuter**.
 
 ## Bootstrap
 
