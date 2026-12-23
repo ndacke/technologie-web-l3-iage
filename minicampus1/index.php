@@ -1,8 +1,21 @@
 <?php
 require "db.php";
 
+$message = isset($_GET['message']) ? $_GET['message'] : ""; // $_GET['message' ?? ''
+
+//LISTE DES ETUDIANTS
 $resultat = mysqli_query($connexion, "SELECT * FROM etudiant ");
 $etudiants = mysqli_fetch_all($resultat, MYSQLI_ASSOC);
+
+
+//SUPPRESSION
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    $id = (int)($_POST['id'] ?? 0);
+    $query = mysqli_prepare($connexion, "DELETE FROM etudiant WHERE idEtudiant = ? ");
+    mysqli_stmt_bind_param($query, "i", $id);
+    mysqli_stmt_execute($query);
+    header("Location: index.php?message=supprime");
+}
 ?>
 
 <!-- LISTE DES ETUDIANTS -->
@@ -24,6 +37,7 @@ $etudiants = mysqli_fetch_all($resultat, MYSQLI_ASSOC);
         <h1 class="h3 mb-3">Les étudiants</h1>
         <a class="btn btn-primary mb-3" href="formulaire.php">+ Ajouter un étudiant</a>
 
+        <?= $message == "ajoute" ? "Ajout effectué avec succés" : ($message == "modifie" ? " Modifictaion effectuée avec succès " : ($message == "supprime" ? " Suppression effectuée avec succès " : "")) ?>
         <table class="table table-striped table-hover align-middle">
             <thead class="table-dark">
                 <tr>
@@ -46,8 +60,11 @@ $etudiants = mysqli_fetch_all($resultat, MYSQLI_ASSOC);
                         <td><?= $etudiant["emailEtudiant"] ?></td>
                         <td><?= $etudiant["classe"] ?></td>
                         <td>
-                            <a class="btn btn-sm btn-outline-primary" href="">Modifier</a>
-                            <button class="btn btn-sm btn-outline-danger" type="submit">Supprimer</button>
+                            <a class="btn btn-sm btn-outline-primary" href="formulaire.php?id=<?= $etudiant["idEtudiant"] ?>">Modifier</a>
+                            <form action="index.php" method="post" onsubmit="return confirm('Voulez-vous supprimer cet étudiant ')">
+                                <input type="hidden" name="id" value="<?= $etudiant["idEtudiant"] ?>">
+                                <button class="btn btn-sm btn-outline-danger" type="submit">Supprimer</button>
+                            </form>
                         </td>
                     </tr>
                 <?php endforeach; ?>

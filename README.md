@@ -39,4 +39,4 @@ Le dossier [bootstrap](bootstrap) contient Bootstrap 5.3.3, utilisable sans Inte
 
 ## Le projet fait en classe
 
-Le dossier [minicampus1](minicampus1) contient le projet tel qu’il est en classe (liste et ajout). Le copier dans `C:\xampp\htdocs\`, exécuter son fichier `minicampus.sql`, puis ouvrir `http://localhost/minicampus1/`.
+Le dossier [minicampus1](minicampus1) contient le projet tel qu’il est en classe (lister, ajouter, modifier, supprimer). Le copier dans `C:\xampp\htdocs\`, exécuter son fichier `minicampus.sql`, puis ouvrir `http://localhost/minicampus1/`.
