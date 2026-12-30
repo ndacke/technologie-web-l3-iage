@@ -28,6 +28,7 @@ Le dossier [bootstrap](bootstrap) contient Bootstrap 5.3.3, utilisable sans Inte
 |---|---|---|
 | 1 | Le backend, PHP, la POO, les API REST, les installations | [Présentation](seance-01/SEANCE_01_notions_php_poo_backend_installations.pdf) · [exemples](seance-01/exemples) |
 | 3 | MiniCampus en PHP simple : lister, ajouter, modifier, supprimer | [Guide minicampus1](seance-03/GUIDE_L3_IAGE_minicampus1.pdf) · [Guide minicampus2, MVC](seance-03/GUIDE_L3_IAGE_minicampus2.pdf) · [kit de départ](seance-03/kit_depart) · [code minicampus1](seance-03/minicampus1) |
+| 5 | Exercice : le CRUD de la table produit en MVC | [Énoncé](seance-05/EXERCICE_CRUD_produit_MVC_L3_IAGE.pdf) |
 
 ## Lancer MiniCampus
 
